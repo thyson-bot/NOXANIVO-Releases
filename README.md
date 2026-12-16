@@ -12,7 +12,7 @@ NoxVyran tarafından geliştirilen NOXANIVO, Android için çevrimdışı hatır
 
 ## İndir
 
-**Güncel test sürümü: NOXANIVO — ECLIPSE 1.0.2 (pre-release)**
+**Güncel test sürümü: NOXANIVO — ECLIPSE 1.0.2 (ön sürüm / pre-release)**
 
 - [APK'yı indir](https://github.com/thyson-bot/NOXANIVO-Releases/releases/download/NX-ECLIPSE-16122026-1.0.2/NoxAnivo-Eclipse-1.0.2.apk)
 - [Sürüm notları](https://github.com/thyson-bot/NOXANIVO-Releases/releases/tag/NX-ECLIPSE-16122026-1.0.2)
@@ -30,9 +30,9 @@ Bu sürüm bir ön sürümdür; kararlı sürüm olarak yayımlanmamıştır. G�
 
 ## Kurulum
 
-Android 8.0 (API 26) veya üzeri gerekir (incelenen kaynak yapılandırmasına göre). APK'yı yalnızca resmî Releases sayfasından indirin. Android isterse indirmeyi açtığınız uygulama için bilinmeyen uygulama kurulumuna izin verin. Kurulumdan sonra bu izni geri kapatabilirsiniz. NOXANIVO'nun bildirim ve kesin alarm izinlerini ihtiyacınıza göre etkinleştirin.
+Önceki kaynak yapılandırmasına göre Android 8.0 (API 26) veya üzeri gerekir. Yayımlanan APK'nın gereksinimleri ayrıca doğrulanmalıdır. APK'yı yalnızca resmî Releases sayfasından indirin. Android isterse APK'yı açtığınız uygulama için bilinmeyen uygulamaların yüklenmesine izin verin. Kurulumdan sonra bu izni geri kapatabilirsiniz. NOXANIVO'nun bildirim ve kesin alarm izinlerini ihtiyacınıza göre etkinleştirin.
 
-Güncellemeden önce yedek alın. Aynı uygulama kimliği ve imzalama anahtarıyla yayımlanan uyumlu yeni sürümler mevcut uygulamanın üzerine kurulabilir.
+Güncellemeden önce yedek alın. Aynı uygulama kimliğine ve uyumlu imzalama anahtarına sahip, daha yüksek sürüm koduyla yayımlanan uyumlu sürümler mevcut uygulamanın üzerine kurulabilir.
 
 ## Belgeler
 
