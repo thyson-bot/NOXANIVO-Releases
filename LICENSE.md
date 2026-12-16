@@ -8,6 +8,6 @@ Hak sahibinin önceden yazılı izni olmadan APK'nın ticari olarak yeniden sat�
 
 Bu izin kaynak kodunun açık kaynak olarak lisanslandığı anlamına gelmez. Üçüncü taraf bileşenlere ilişkin haklar, ilgili bileşenlerin kendi lisans koşullarına tabidir. Emredici hukuk uyarınca vazgeçilemeyen haklar saklıdır.
 
-Destek ve izin talepleri: noxanivo@gmail.com.
+Destek ve izin talepleri: [noxanivo@gmail.com](mailto:noxanivo@gmail.com).
 
-[ Kullanım koşulları ](TERMS.md)
+[Kullanım koşulları](TERMS.md)
