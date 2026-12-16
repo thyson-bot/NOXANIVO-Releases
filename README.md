@@ -7,6 +7,9 @@
 
 NoxVyran tarafından geliştirilen NOXORA, Android için çevrimdışı hatırlatma, görev ve kişisel ilerleme uygulamasıdır. Bu depo resmî APK dağıtımı içindir; kaynak kodu içermez.
 
+> [!WARNING]
+> **Hatırlatmalar için gerekli Android izni:** Telefonunuzun Ayarlar bölümünden **Alarmlar ve hatırlatıcılar** ekranını bulun, NOXORA'yı seçin ve **Alarm ve hatırlatıcı ayarlamasına izin ver** seçeneğini etkinleştirin. Bildirim izninin de açık olduğundan emin olun. Kesin alarm izni kapalıysa zamanlanmış hatırlatmalar beklenen saatte çalışmayabilir. Ayarların konumu ve adı telefon modeline ve Android sürümüne göre değişebilir.
+
 ## İndir
 
 - [Yayımlanan sürümler](https://github.com/thyson-bot/NOXORA-Releases/releases)
