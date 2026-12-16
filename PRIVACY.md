@@ -1,8 +1,8 @@
-# NOXORA — Gizlilik ve veri kullanımı
+# NOXANIVO — Gizlilik ve veri kullanımı
 
 Teknik bilgilendirme taslağı • 16 Aralık 2026
 
-Bu belge mevcut kaynak kodu incelemesine dayanır. Destek e-postaları için veri sorumlusunun hukuki kimliği, işleme şartları, saklama süreleri ve olası yurt dışı aktarım koşulları kesinleştirildiğinde nihai KVKK aydınlatma metni ayrıca tamamlanacaktır.
+Bu belge önceki kaynak kodu incelemesine dayanır; marka adı ve güncel destek adresi yenilenmiştir. Yeni imzalı APK ayrıca doğrulanmalıdır. Destek e-postaları için veri sorumlusunun hukuki kimliği, işleme şartları, saklama süreleri ve olası yurt dışı aktarım koşulları kesinleştirildiğinde nihai KVKK aydınlatma metni ayrıca tamamlanacaktır.
 
 ## Cihazdaki kayıtlar
 Görev adları, notlar, hatırlatma tarihleri, tekrarlar, tamamlanma geçmişi, istatistikler, başarımlar ve uygulama tercihleri uygulamanın işlevlerini yerine getirmek için cihazda tutulur. İncelenen Android manifestinde INTERNET izni bulunmaz ve WebView ağ yüklemeleri engellenir. Uygulamanın temel işlevleri hesap veya sunucu bağlantısı gerektirmez.
@@ -18,10 +18,10 @@ Uygulama; açılış, arka plana geçiş, belirli işlem olayları, hata sınıf
 
 Hata raporu gönderme isteğe bağlıdır. Rapor oluşturulduğunda seçilen e-posta uygulamasına taslak ve .nxlog eki aktarılır; gönderim kullanıcı tarafından yapılır. Kullanıcı isterse rapora cihaz markası/modeli, Android sürümü, RAM, ekran çözünürlüğü, dil, pil tasarrufu ve bildirim/alarm izinlerinin durumu eklenir. Yazılan açıklama e-posta gövdesinde yer alır; gönderen e-posta adresi ve e-posta servisinin olağan iletişim verileri de destek iletişiminin parçası olabilir. Hassas kişisel bilgileri açıklamaya eklemeyin.
 
-Destek adresi: noxoraspt@gmail.com. İletilen raporlar hata inceleme ve destek amacıyla kullanılır. Yerel kayıtların silinmesi, daha önce e-posta ile gönderilmiş kopyaları silmez. E-posta sağlayıcısının kendi gizlilik koşulları geçerlidir.
+Güncel destek adresi: noxanivo@gmail.com. Önceki test sürümlerinde eski destek adresi yer alabilir. İletilen raporlar hata inceleme ve destek amacıyla kullanılır. Yerel kayıtların silinmesi, daha önce e-posta ile gönderilmiş kopyaları silmez. E-posta sağlayıcısının kendi gizlilik koşulları geçerlidir.
 
 ## Silme ve başvuru
-Uygulama içindeki silme ve çöp kutusu işlevlerini kullanabilir veya Android ayarlarından uygulama verilerini temizleyebilirsiniz. Haricî yedekleri ayrıca silmeniz gerekir. Destek yoluyla ilettiğiniz kişisel veriler hakkında bilgi, düzeltme veya silme taleplerinizi noxoraspt@gmail.com adresine iletebilirsiniz; uygulanabilir kanuni haklar saklıdır.
+Uygulama içindeki silme ve çöp kutusu işlevlerini kullanabilir veya Android ayarlarından uygulama verilerini temizleyebilirsiniz. Haricî yedekleri ayrıca silmeniz gerekir. Destek yoluyla ilettiğiniz kişisel veriler hakkında bilgi, düzeltme veya silme taleplerinizi noxanivo@gmail.com adresine iletebilirsiniz; uygulanabilir kanuni haklar saklıdır.
 
 ## İndirme sitesi
-GitHub ve NOXARIUM web sitesi, Android uygulamasından ayrı hizmetlerdir. Bu belge onların çerezlerini, erişim günlüklerini veya diğer web sitesi veri işlemlerini kapsamaz.
+GitHub ve NOXALVETH web sitesi, Android uygulamasından ayrı hizmetlerdir. Bu belge onların çerezlerini, erişim günlüklerini veya diğer web sitesi veri işlemlerini kapsamaz.
