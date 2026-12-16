@@ -1,2 +1,40 @@
-# NOXORA-Releases
-NOXORA Official Android Releases
+# NOXORA
+
+**Unutmamak için tasarlandı.**
+
+NoxVyran tarafından geliştirilen NOXORA, Android için çevrimdışı hatırlatma, görev ve kişisel ilerleme uygulamasıdır. Bu depo resmî APK dağıtımı içindir; kaynak kodu içermez.
+
+## İndir
+
+- [Yayımlanan sürümler](https://github.com/thyson-bot/NOXORA-Releases/releases)
+- [En güncel kararlı sürüm](https://github.com/thyson-bot/NOXORA-Releases/releases/latest)
+
+APK yayımlandığında sürümün Assets bölümündeki `NOXORA.apk` dosyasını indirin. Henüz yayımlanmış bir sürüm yoksa indirme bağlantısı çalışmaz.
+
+## Özellikler
+
+- Görevler ve zamanlanmış hatırlatmalar
+- Esnek tekrarlar ve çok aşamalı tamamlama
+- Takvim, arama ve filtreler
+- İstatistikler, başarımlar ve gelişen Nüve
+- Manuel ve isteğe bağlı otomatik yerel yedekler
+
+## Kurulum
+
+Android 8.0 (API 26) veya üzeri gerekir (incelenen kaynak yapılandırmasına göre). APK'yı yalnızca resmî Releases sayfasından indirin. Android isterse indirmeyi açtığınız uygulama için bilinmeyen uygulama kurulumuna izin verin. Kurulumdan sonra bu izni geri kapatabilirsiniz. NOXORA'nın bildirim ve kesin alarm izinlerini ihtiyacınıza göre etkinleştirin.
+
+Güncellemeden önce yedek alın. Aynı uygulama kimliği ve imzalama anahtarıyla yayımlanan uyumlu yeni sürümler mevcut uygulamanın üzerine kurulabilir.
+
+## Belgeler
+
+- [Yazılım lisansı](LICENSE.md)
+- [Kullanım koşulları](TERMS.md)
+- [Gizlilik ve veri kullanımı — teknik taslak](PRIVACY.md)
+- [Üçüncü taraf bileşenler — ön inceleme](THIRD_PARTY_NOTICES.md)
+- [Güvenlik bildirimi](SECURITY.md)
+
+## Destek
+
+noxoraspt@gmail.com · [NOXARIUM](https://noxarium.blogspot.com/)
+
+Telif hakkı © 2026 NoxVyran. Tüm hakları saklıdır.
