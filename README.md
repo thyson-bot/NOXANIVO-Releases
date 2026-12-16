@@ -2,6 +2,9 @@
 
 **Unutmamak için tasarlandı.**
 
+> [!IMPORTANT]
+> **Test süreci hakkında:** NOXORA şu ana kadar yalnızca tek bir Android cihazda test edilmiştir. Farklı cihazlarda ve Android sürümlerinde beklenmeyen sorunlarla karşılaşabilirsiniz. Herhangi bir hata, performans problemi veya bildirim sorunu yaşarsanız lütfen uygulama içindeki hata bildirimi özelliğini kullanarak ya da noxoraspt@gmail.com adresine ulaşarak bize bildirin. Mümkünse cihaz modelinizi, Android sürümünüzü ve sorunun nasıl oluştuğunu belirtin. Geri bildirimleriniz NOXORA'nın gelişimine katkı sağlayacaktır. Teşekkürler!
+
 NoxVyran tarafından geliştirilen NOXORA, Android için çevrimdışı hatırlatma, görev ve kişisel ilerleme uygulamasıdır. Bu depo resmî APK dağıtımı içindir; kaynak kodu içermez.
 
 ## İndir
