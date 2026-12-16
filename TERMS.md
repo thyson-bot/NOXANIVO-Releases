@@ -1,15 +1,15 @@
-# NOXORA — Kullanım koşulları
+# NOXANIVO — Kullanım koşulları
 
 16 Aralık 2026
 
 ## 1. Uygulama
-NOXORA; hatırlatma, görev, takvim ve kişisel ilerleme takibi için geliştirilen bir Android uygulamasıdır. Resmî APK, bu deponun Releases bölümünde dağıtılır.
+NOXANIVO; hatırlatma, görev, takvim ve kişisel ilerleme takibi için geliştirilen bir Android uygulamasıdır. Resmî APK, bu deponun Releases bölümünde dağıtılır.
 
 ## 2. Kullanım izni
 Kişisel kullanım ücretsizdir. Diğer kullanım ve dağıtım hakları [yazılım lisansında](LICENSE.md) açıklanır.
 
 ## 3. Hatırlatmalar ve veri güvenliği
-Android izinleri, pil yönetimi, cihazın kapanması, saat değişiklikleri ve işletim sistemi kısıtlamaları bildirimleri etkileyebilir. NOXORA tek başına acil durum, hayati önem taşıyan ilaç veya güvenlik hatırlatmaları için güvenilir bir sistem olarak kullanılmamalıdır. Önemli veriler için düzenli yedek alın. Dışa aktarılan JSON yedekleri şifreli değildir.
+Android izinleri, pil yönetimi, cihazın kapanması, saat değişiklikleri ve işletim sistemi kısıtlamaları bildirimleri etkileyebilir. NOXANIVO tek başına acil durum, hayati önem taşıyan ilaç veya güvenlik hatırlatmaları için güvenilir bir sistem olarak kullanılmamalıdır. Önemli veriler için düzenli yedek alın. Dışa aktarılan JSON yedekleri şifreli değildir.
 
 ## 4. Güncellemeler ve destek
 Yeni sürümler özellikleri değiştirebilir veya hataları düzeltebilir. Belirli bir güncelleme takvimi veya kesintisiz destek taahhüdü verilmez. Kurulum ve güncelleme için resmî APK'yı kullanın.
@@ -18,4 +18,4 @@ Yeni sürümler özellikleri değiştirebilir veya hataları düzeltebilir. Beli
 Uygulama mevcut haliyle sunulur; hatasız veya her cihazla uyumlu çalışma garantisi verilmez. Bu hüküm, uygulanabilir hukuk uyarınca sınırlandırılamayan sorumlulukları ve tüketici haklarını ortadan kaldırmaz.
 
 ## 6. Gizlilik ve iletişim
-[Veri kullanımı ve gizlilik bilgileri](PRIVACY.md). Destek: noxoraspt@gmail.com.
+[Veri kullanımı ve gizlilik bilgileri](PRIVACY.md). Destek: noxanivo@gmail.com.
